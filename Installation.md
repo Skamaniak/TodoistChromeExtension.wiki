@@ -7,4 +7,4 @@ Unfortunately, the plugin is not in official Chrome store so installation is not
 
 And that's it. If you want to update it, you can just git pull the repository and refresh the plugin on the Chrome extension page
 
-![](documentation/pluginCard.png "Plugin Card on Chrome extension page")
+![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/pluginCard.png "Plugin Card on Chrome extension page")
