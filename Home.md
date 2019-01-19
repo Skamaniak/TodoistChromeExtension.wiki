@@ -16,4 +16,5 @@ The plugin will allow you to create a Todoist task from Jira ticket, Gmail, Conf
 For more details please see [plugin Configuration].(https://github.com/Skamaniak/TodoistChromeExtension/wiki/Plugin-Configuration)
 
 ### Other
+* [Notifications](https://github.com/Skamaniak/TodoistChromeExtension/wiki/Notifications
 * [Known Limitations](https://github.com/Skamaniak/TodoistChromeExtension/wiki/Known-Limitations)
