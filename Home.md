@@ -13,7 +13,7 @@ The plugin will allow you to create a Todoist task from Jira ticket, Gmail, Conf
 * Todoist task priority can be reflected from Jira issue
 * Embedded button in Gmail toolbar
 
-For more details please see [plugin Configuration].(https://github.com/Skamaniak/TodoistChromeExtension/wiki/Plugin-Configuration)
+For more details please see [plugin Configuration](https://github.com/Skamaniak/TodoistChromeExtension/wiki/Plugin-Configuration).
 
 ### Other
 * [Notifications](https://github.com/Skamaniak/TodoistChromeExtension/wiki/Notifications)
