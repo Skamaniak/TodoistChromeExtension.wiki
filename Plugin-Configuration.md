@@ -9,3 +9,5 @@ Voila! Everything should be ready now.
 
 Options dialog contains more configuration
 ![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/PlugginOptions.png "Plugin options")
+
+Using the dialog you can configure templates used for creation of Todoist tasks. In default, plugin creates tasks as shown in the following picture
