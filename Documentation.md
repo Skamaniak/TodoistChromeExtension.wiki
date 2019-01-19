@@ -1,4 +1,3 @@
-# Welcome
 This page represents navigation in the documentation of the Todoist Chrome plugin 
 
 ### What it does?
