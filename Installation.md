@@ -6,3 +6,5 @@ Unfortunately, the plugin is not in official Chrome store so installation is not
 5) Select folder which contains the cloned plugin repository
 
 And that's it. If you want to update it, you can just git pull the repository and refresh the plugin on the Chrome extension page
+
+![](documentation/pluginCard.png "Plugin Card on Chrome extension page")
