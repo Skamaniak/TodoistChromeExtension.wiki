@@ -7,8 +7,9 @@ Before you start using the plugin, you need to fill in the Todoist API key. You 
 
 Voila! Everything should be ready now.
 
+### Customizations
 Options dialog contains more configuration
-![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/PlugginOptions.png "Plugin options")
+![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/PluginOptions.png "Plugin options")
 
 Using the dialogue you can configure templates used for the creation of Todoist tasks. In default, the plugin creates tasks as shown in the following picture
 
