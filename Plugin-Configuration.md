@@ -9,8 +9,10 @@ Voila! Everything should be ready now.
 
 ### Customizations
 Options dialog contains more configuration
+
 ![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/PluginOptions.png "Plugin options")
 
+#### Custom Templates
 Using the dialogue you can configure templates used for the creation of Todoist tasks. In default, the plugin creates tasks as shown in the following picture
 
 ![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/TodoistInbox.png "Todoist inbox")
@@ -20,4 +22,8 @@ Each task is clickable and navigates directly to the resource from which it was 
 
 You can customise templates as you will, each one of them has multiple parameters. To see all available parameters hover over the question mark icon in the Options dialogue. You can, for example, include issue type from Jira ticket or sender details from an email and much more.
 
+#### Jira Issue Priority Reflection
 There is also an option to enable reflecting of Jira ticket priority into a Todoist task.
+By setting "Reflect Priority" to Yes in the Options dialogue additional configuration appears. Because there are 5 issue priorities in Jira but Todoist has only 4, you need to specify the mapping between those.
+
+![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/JiraReflectPriority.png "Reflect Priority")
