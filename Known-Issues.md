@@ -1,0 +1,1 @@
+* Adding of a task is not working when the Jira ticket detail is opened from RapidBoard view (it is shown in a JavaScript modal dialogue). It is not possible to scrape the issue details without nasty hacking because all the element identifiers are randomly generated and there is no API for retrieving information nicely.
