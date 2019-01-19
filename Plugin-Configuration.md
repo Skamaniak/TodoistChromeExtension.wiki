@@ -12,7 +12,6 @@ Options dialog contains more configuration
 
 Using the dialogue you can configure templates used for the creation of Todoist tasks. In default, the plugin creates tasks as shown in the following picture
 
-<br/>
 ![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/TodoistInbox.png "Todoist inbox")
 
 As you can see, inbox contains 4 tasks - one created from email, Jira issue, confluence page and generic website.
