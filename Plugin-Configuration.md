@@ -1,13 +1,23 @@
-Before you start using the plugin, you need to fill in the todoist API key. You can get the key this way
+Before you start using the plugin, you need to fill in the Todoist API key. You can get the key this way
 1) Log into https://todoist.com
 2) Click the cog icon in the upper right corner and select Settings
 3) Navigate to Integrations section and scroll down to API token 
 4) Right-click at the plugin icon in the browser and select Options
-5) Fill in the Todoist API token and save the dialog
+5) Fill in the Todoist API token and save the dialogue
 
 Voila! Everything should be ready now.
 
 Options dialog contains more configuration
 ![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/PlugginOptions.png "Plugin options")
 
-Using the dialog you can configure templates used for creation of Todoist tasks. In default, plugin creates tasks as shown in the following picture
+Using the dialogue you can configure templates used for the creation of Todoist tasks. In default, the plugin creates tasks as shown in the following picture
+
+<br/>
+![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/TodoistInbox.png "Todoist inbox")
+
+As you can see, inbox contains 4 tasks - one created from email, Jira issue, confluence page and generic website.
+Each task is clickable and navigates directly to the resource from which it was created (e.g. directly to email detail)
+
+You can customise templates as you will, each one of them has multiple parameters. To see all available parameters hover over the question mark icon in the Options dialogue. You can, for example, include issue type from Jira ticket or sender details from an email and much more.
+
+There is also an option to enable reflecting of Jira ticket priority into a Todoist task.
