@@ -15,4 +15,5 @@ Every time the user opens a website, the plugin tries to inject correct content 
 2. Confluence
 3. Jira
 4. Generic Website
+
 First matching will cause the respective scripts to be injected. That means if you, for example, change Gmail regex to be `.*`, then it will always match, other regexes will not be even evaluated and the plugin will think that every page is Gmail.
