@@ -27,3 +27,6 @@ There is also an option to enable reflecting of Jira ticket priority into a Todo
 By setting "Reflect Priority" to Yes in the Options dialogue additional configuration appears. Because there are 5 issue priorities in Jira but Todoist has only 4, you need to specify the mapping between those.
 
 ![](https://github.com/Skamaniak/TodoistChromeExtension/blob/master/documentation/JiraReflectPriority.png "Reflect Priority")
+
+#### Advanced Configuration
+You can find advanced configuration described in a [separate page](https://github.com/Skamaniak/TodoistChromeExtension/wiki/Advanced-Plugin-Configuration).
