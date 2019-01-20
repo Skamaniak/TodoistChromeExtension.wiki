@@ -9,7 +9,7 @@ These are used internally by the plugin for identifying the website and allows c
 Plugin now supports only cloud versions of Jira and Confluence but maybe you have your own under a different URL, regex customization allows you to use the plugin even with your own Jira or Confluence instance.
 Another reason could be that you do not want the plugin to inject anything on some pages (although it should be always safe) so you can update the URL regex for `Generic Websites` to exclude some.
 
-#### How the site matching work?
+#### How the site recognition work?
 Every time the user opens a website, the plugin tries to inject correct content scripts as described above. You may have noticed that some regexes are overlapping (e.g. the one for generic websites `.*` covers any website), because of that, the regexes are applied in a certain order
 1. Gmail
 2. Confluence
@@ -17,3 +17,4 @@ Every time the user opens a website, the plugin tries to inject correct content 
 4. Generic Website
 
 First matching will cause the respective scripts to be injected. That means if you, for example, change Gmail regex to be `.*`, then it will always match, other regexes will not be even evaluated and the plugin will think that every page is Gmail.
+The order is fixed and cannot be changed.
