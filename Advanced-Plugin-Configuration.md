@@ -3,7 +3,7 @@ The page describes advanced configuration options. You can access it by right-cl
 > Please do not change anything in advanced configuration unless you are absolutely sure what you are doing
 
 Now you should see new fields named `URL Regex` in each one of Gmail, Confluence, Jira and Generic Website sections.
-These are used internally by the plugin for identifying the website and allows customised script injection. The plugin uses different scripts for scraping data from each supported websites so features like Jira issue priority reflection or getting data about the email sender are possible. If you change the regex, you may break the correct website detection and thus break the plugin.
+These are used internally by the plugin for identifying the website and allows customised script injection. The plugin uses different scripts for scraping data from each supported websites so features like Jira issue priority reflection or getting data about the email sender are possible. If you change the regex, you may break the website recognition mechanism and thus break the plugin.
 
 #### Why is it configurable then?
 Plugin now supports only cloud versions of Jira and Confluence but maybe you have your own under a different URL, regex customization allows you to use the plugin even with your own Jira or Confluence instance.
