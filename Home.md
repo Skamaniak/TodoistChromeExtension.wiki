@@ -4,7 +4,7 @@ This page represents navigation in the documentation of the Todoist Chrome plugi
 The plugin will allow you to create a Todoist task from Jira ticket, Gmail, Confluence page or any other generic website with a single click.
 
 ### Setting the Plugin up
-* [Installation Guide](https://github.com/Skamaniak/TodoistChromeExtension/wiki/Installation-Guide)
+* Install plugin via [Chrome store](https://chrome.google.com/webstore/detail/todoist-for-everything/olbmolkpipedecpbmkmobdadpkbdgkkc)
 * [Plugin Configuration](https://github.com/Skamaniak/TodoistChromeExtension/wiki/Plugin-Configuration)
 * [How to use?](https://github.com/Skamaniak/TodoistChromeExtension/wiki/How-to-use)
 
