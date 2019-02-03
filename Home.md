@@ -10,6 +10,7 @@ The plugin will allow you to create a Todoist task from Jira ticket, Gmail, Conf
 
 ### Features
 * Specific Todoist task templates
+* You can add a simple message to each task and select project for it
 * Todoist task priority can be reflected from Jira issue
 * Embedded button in Gmail toolbar
 * Plugin can be configured even for proprietary Jira and Confluence instances (not just the cloud ones)
